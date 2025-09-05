@@ -1,0 +1,1 @@
+{"name":"Local: m63","url":"c:\\Users\\Dell\\CPPcourse\\algorithm\\m63.cpp","tests":[{"id":1731581592240,"input":"3\n7\nracecar\n2\nmy\n5\nmodem","output":"0\n-1\n1"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\Dell\\CPPcourse\\algorithm\\m63.cpp","group":"local","local":true}
